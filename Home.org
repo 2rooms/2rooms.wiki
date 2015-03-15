@@ -5,4 +5,4 @@ Welcome to the 2rooms wiki!
   - [[athens-science-fest][Athens Science Fest]]
   - [[electric-nights][Electric Nights]]
   - [[avarts-fest-15][AVARTS Fest 2015]]
-- [[links][[Links, further things to study]]
+- [[links][Links, further things to study]]
