@@ -1,5 +1,5 @@
 - Raymond Roussel
-  - http://www.rousselnia.fr/
-  - http://bit.ly/1Ehe49j
-  - http://piratebox.cc/
-  - http://iani.github.io/performigrations/
+  - [[http://www.rousselnia.fr/]]
+  - [[http://bit.ly/1Ehe49j]]
+  - [[http://piratebox.cc/]]
+  - [[http://iani.github.io/performigrations/]]
